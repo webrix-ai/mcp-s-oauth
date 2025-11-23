@@ -644,3 +644,15 @@ MIT License - see [LICENSE](LICENSE) file for details.
 - [Model Context Protocol](https://github.com/modelcontextprotocol)
 - [MCP Servers](https://github.com/modelcontextprotocol/servers)
 - [Express.js](https://expressjs.com)
+
+## Hosted Solution
+Visit [webrix.ai](https://www.webrix.ai?utm_source=github&utm_medium=readme&utm_campaign=mcp-s-auth&utm_content=hosted_solution_link) for our fully managed hosting solution with advanced features:
+
+Zero Configuration: Get started in seconds without any setup
+Enterprise-grade Security: Advanced SSO authentication for all MCP interactions
+20+ Pre-built Connectors: Fast plug-and-play integration with hundreds of tools
+Roles & Permissions: Granular access control with custom role definitions
+Monitoring & Analytics: Real-time insights into your MCP usage
+High Availability: 99.9% uptime SLA with global CDN
+Premium Support: Direct access to our engineering team
+Custom Integrations: Build and deploy custom MCP connectors
